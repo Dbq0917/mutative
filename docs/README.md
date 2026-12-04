@@ -6,7 +6,10 @@
 
 ## Interfaces
 
+- [DraftPersistenceOptions](interfaces/DraftPersistenceOptions.md)
+- [DraftStore](interfaces/DraftStore.md)
 - [Options](interfaces/Options.md)
+- [PersistenceStorage](interfaces/PersistenceStorage.md)
 
 ## Type Aliases
 
@@ -32,6 +35,7 @@
 - [isDraft](functions/isDraft.md)
 - [isDraftable](functions/isDraftable.md)
 - [markSimpleObject](functions/markSimpleObject.md)
+- [openDraftStore](functions/openDraftStore.md)
 - [original](functions/original.md)
 - [rawReturn](functions/rawReturn.md)
 - [unsafe](functions/unsafe.md)
